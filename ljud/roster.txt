@@ -1,0 +1,42 @@
+Vilken pinne är längst?
+Vilken pinne är kortast?
+Vilken är tyngst?
+Vilken är lättast?
+Vilken burk rymmer mest?
+Vilken burk rymmer minst?
+Var är bollen?
+Den längsta pinnen! 3 steg.
+Den längsta pinnen! 4 steg.
+Den längsta pinnen! 5 steg.
+Den längsta pinnen! 6 steg.
+Den längsta pinnen! 7 steg.
+Den längsta pinnen! 8 steg.
+Den längsta pinnen! 9 steg.
+Den längsta pinnen! 10 steg.
+Den kortaste pinnen! 3 steg.
+Den kortaste pinnen! 4 steg.
+Den kortaste pinnen! 5 steg.
+Den kortaste pinnen! 6 steg.
+Den kortaste pinnen! 7 steg.
+Den kortaste pinnen! 8 steg.
+Den kortaste pinnen! 9 steg.
+Den kortaste pinnen! 10 steg.
+Fjädern är tyngst!
+Äpplet är tyngst!
+Stocken är tyngst!
+Stenen är tyngst!
+Fjädern är lättast!
+Äpplet är lättast!
+Stocken är lättast!
+Stenen är lättast!
+Det var lilla burken!
+Det var mellanburken!
+Det var stora burken!
+Bollen ligger i lådan!
+Bollen ligger på lådan!
+Bollen ligger under lådan!
+Bollen ligger bredvid lådan!
+Nja, prova igen!
+Bra jobbat! Du mätte allt i gläntan.
+# tillagda när talsyntesen togs bort
+Prova igen!
