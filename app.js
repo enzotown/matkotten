@@ -555,7 +555,7 @@ function drawKotten(glad) {
 /* ---------------- HUD ---------------- */
 function drawHud() {
   /* stjärnorna till vänster */
-  const r = L.starR, gap = r * 2.5, x0 = 12 + r, y = L.hudCy;
+  const r = L.starR, gap = r * 2.5, x0 = Math.max(12, 76) + r, y = L.hudCy;
   for (let i = 0; i < ANTAL; i++) {
     const x = x0 + i * gap;
     if (i < G.stjarnor) {
