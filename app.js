@@ -11,6 +11,11 @@
    Figuren är Kotten (kotten.js). Allt ritas i canvas — inget CDN, inga emoji. */
 'use strict';
 
+/* Skolappars kodsnutt: rapportera omgångar */
+function skolStart() { try { window.skolappar?.event('round_start'); } catch (e) {} }
+function skolKlar(pct) { try { window.skolappar?.event('round_done', Math.max(0, Math.min(100, Math.round(pct)))); } catch (e) {} }
+function skolNiva(n) { try { window.skolappar?.event('level', Math.max(1, Math.min(50, Math.round(n)))); } catch (e) {} }
+
 const cv = document.getElementById('c');
 const ctx = cv.getContext('2d');
 
@@ -879,6 +884,7 @@ function startSpel() {
   startRunda();
 }
 function startRunda() {
+  skolStart();
   G.data = byggRunda(G.runda);
   G.vald = null; G.solved = false; G.fel = 0; G.wrongId = null; G.wrongT = 0;
   G.until = 0; G.bubble = null; G.fyll = 0;
@@ -900,6 +906,7 @@ function valj(id) {
   G.vald = id;
   if (id === G.data.ratt) {
     G.solved = true; G.vald = null;
+    skolKlar(100);
     G.stjarnor = Math.min(ANTAL, G.stjarnor + 1);
     G.pop = 0;
     if (G.data.st === 'burk') { G.fyll = 0; SND.vatten(); }
