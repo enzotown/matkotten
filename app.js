@@ -422,18 +422,27 @@ function drawApple(cx, cy, r) {
   ctx.fill();
 }
 function drawFjader(cx, cy, r) {
+  // a feather: a pointed vane with a notch, slanted barbs and a bare quill at the bottom
   ctx.save();
   ctx.translate(cx, cy); ctx.rotate(-0.55);
   ctx.fillStyle = COL.mint;
   ctx.beginPath();
-  ctx.ellipse(0, 0, r * 0.42, r * 1.25, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = COL.mintD;
-  ctx.beginPath();
-  ctx.ellipse(0, -r * 0.20, r * 0.20, r * 0.62, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.strokeStyle = 'rgba(79,120,110,.85)'; ctx.lineWidth = Math.max(2, r * 0.10); ctx.lineCap = 'round';
-  ctx.beginPath(); ctx.moveTo(0, r * 1.20); ctx.lineTo(0, -r * 1.15); ctx.stroke();
+  ctx.moveTo(0, -r * 1.25);
+  ctx.quadraticCurveTo(r * 0.52, -r * 0.70, r * 0.40, r * 0.10);
+  ctx.lineTo(r * 0.20, r * 0.02);
+  ctx.quadraticCurveTo(r * 0.36, r * 0.50, 0, r * 0.82);
+  ctx.quadraticCurveTo(-r * 0.46, r * 0.40, -r * 0.42, -r * 0.30);
+  ctx.quadraticCurveTo(-r * 0.36, -r * 0.90, 0, -r * 1.25);
+  ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = COL.mintD; ctx.lineWidth = Math.max(1.2, r * 0.05); ctx.lineCap = 'round';
+  for (let i = 0; i < 6; i++) {
+    const y = -r * 0.95 + i * r * 0.30;
+    const half = r * (0.30 - Math.abs(i - 2.2) * 0.04);
+    ctx.beginPath(); ctx.moveTo(0, y + r * 0.10); ctx.lineTo(half, y - r * 0.08); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(0, y + r * 0.10); ctx.lineTo(-half, y - r * 0.08); ctx.stroke();
+  }
+  ctx.strokeStyle = 'rgba(79,120,110,.95)'; ctx.lineWidth = Math.max(2, r * 0.10);
+  ctx.beginPath(); ctx.moveTo(0, r * 1.25); ctx.lineTo(0, -r * 1.15); ctx.stroke();
   ctx.restore();
 }
 function drawTung(id, cx, cy, r) {
