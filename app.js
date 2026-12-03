@@ -835,7 +835,7 @@ function drawIntro() {
   textFit('Längst, tyngst och mest i gläntan', W / 2, H * 0.13 + clamp(W * 0.062, 26, 52),
     clamp(W * 0.036, 14, 24), COL.dim, W - 30, false);
   const r = clamp(Math.min(W * 0.13, H * 0.10), 42, 96);
-  drawKnapp(W / 2, H * 0.885, r, 'play', 'BÖRJA', COL.mint, COL.mintD);
+  drawKnapp(W / 2, Math.min(H * 0.885, H - r - 36), r, 'play', 'BÖRJA', COL.mint, COL.mintD);
 }
 
 function drawKlar() {
@@ -853,7 +853,7 @@ function drawKlar() {
   textFit('Du mätte allt i gläntan.', W / 2, H * 0.30 + clamp(W * 0.058, 24, 48),
     clamp(W * 0.034, 14, 22), COL.dim, W - 30, false);
   const br = clamp(Math.min(W * 0.13, H * 0.10), 42, 96);
-  drawKnapp(W / 2, H * 0.885, br, 'again', 'SPELA IGEN', COL.coral, COL.coralD);
+  drawKnapp(W / 2, Math.min(H * 0.885, H - br - 36), br, 'again', 'SPELA IGEN', COL.coral, COL.coralD);
 }
 
 /* ---------------- ritning ---------------- */
